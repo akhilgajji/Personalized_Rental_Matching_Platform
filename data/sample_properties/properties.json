@@ -1,0 +1,244 @@
+[
+  {
+    "title": "Sunlit 2BHK Garden House in Indiranagar",
+    "description": "Quiet tree-lined 2BHK independent house steps from Indiranagar Metro, featuring dedicated remote-work desk, sunlit balcony, modular kitchen, and full power backup.",
+    "property_type": "house",
+    "address": "12th Main Road, HAL 2nd Stage, Indiranagar",
+    "city": "Bengaluru",
+    "locality": "Indiranagar",
+    "latitude": 12.9718,
+    "longitude": 77.6412,
+    "capacity": 4,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "house_rules": ["No loud music after 10 PM", "Family & working professionals welcome", "Small pets allowed with prior notice"],
+    "lifestyle_tags": ["quiet", "remote work", "near metro", "family", "pet friendly"],
+    "amenities": ["Wi-Fi", "Power Backup", "Kitchen", "Parking", "Workspace", "CCTV"],
+    "prices": [
+      {"amount": 32000, "currency": "INR", "billing_period": "monthly", "deposit_amount": 90000, "tax_percent": 0, "utility_charges": 1500, "mandatory_charges": 1000, "charge_notes": "Society water & common maintenance INR 1,000/mo; BESCOM electricity metered."}
+    ],
+    "image_url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
+  },
+  {
+    "title": "Scholar's Haven Executive PG Koramangala",
+    "description": "Modern paying guest accommodation designed for students and young tech professionals near Christ University and Sony World Junction. Includes high-speed fiber Wi-Fi, biometric gate, and housekeeping.",
+    "property_type": "pg",
+    "address": "4th Block, Near Sony Signal, Koramangala",
+    "city": "Bengaluru",
+    "locality": "Koramangala",
+    "latitude": 12.9352,
+    "longitude": 77.6245,
+    "capacity": 2,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "house_rules": ["Biometric entry 24/7", "Visitors allowed in lounge till 8 PM", "No smoking indoors"],
+    "lifestyle_tags": ["student", "budget", "near college", "remote work"],
+    "amenities": ["Wi-Fi", "AC", "Laundry", "Meals", "Security", "CCTV", "Power Backup"],
+    "prices": [
+      {"amount": 13500, "currency": "INR", "billing_period": "monthly", "deposit_amount": 15000, "tax_percent": 0, "utility_charges": 0, "mandatory_charges": 500, "charge_notes": "Breakfast & dinner included; AC electricity sub-metered at actuals."}
+    ],
+    "image_url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1000&q=80"
+  },
+  {
+    "title": "NomadHub Co-Living Hostel HSR Layout",
+    "description": "Vibrant social hostel and co-living hub with ergonomic coworking lounge, pod beds, lockers, rooftop cafe, and weekly community dinners.",
+    "property_type": "hostel",
+    "address": "27th Main, Sector 1, HSR Layout",
+    "city": "Bengaluru",
+    "locality": "HSR Layout",
+    "latitude": 12.9121,
+    "longitude": 77.6446,
+    "capacity": 1,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "house_rules": ["Quiet hours in dorms 11 PM - 7 AM", "Locker key deposit refundable"],
+    "lifestyle_tags": ["budget", "student", "remote work", "non-smoking"],
+    "amenities": ["Wi-Fi", "Workspace", "Laundry", "CCTV", "Kitchen", "Security"],
+    "prices": [
+      {"amount": 8500, "currency": "INR", "billing_period": "monthly", "deposit_amount": 5000, "tax_percent": 5, "utility_charges": 0, "mandatory_charges": 0, "charge_notes": "All-inclusive dorm bunk + coworking pass."},
+      {"amount": 650, "currency": "INR", "billing_period": "nightly", "deposit_amount": 0, "tax_percent": 5, "utility_charges": 0, "mandatory_charges": 0, "charge_notes": "Short-stay dorm bed rate."}
+    ],
+    "image_url": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=1000&q=80"
+  },
+  {
+    "title": "The Crest Boutique Business Hotel Whitefield",
+    "description": "Contemporary business hotel minutes from ITPL and Vydehi Hospital, offering soundproof suites, complimentary breakfast buffet, and airport shuttle support.",
+    "property_type": "hotel",
+    "address": "ITPL Main Road, Brookefield, Whitefield",
+    "city": "Bengaluru",
+    "locality": "Whitefield",
+    "latitude": 12.9798,
+    "longitude": 77.7215,
+    "capacity": 2,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "house_rules": ["Valid government ID at check-in", "Check-out 11:00 AM"],
+    "lifestyle_tags": ["remote work", "luxury", "near hospital", "non-smoking"],
+    "amenities": ["Wi-Fi", "AC", "Breakfast", "Gym", "Parking", "Workspace", "CCTV"],
+    "prices": [
+      {"amount": 3800, "currency": "INR", "billing_period": "nightly", "deposit_amount": 0, "tax_percent": 12, "utility_charges": 0, "mandatory_charges": 0, "charge_notes": "12% GST applicable as per room tariff."},
+      {"amount": 24000, "currency": "INR", "billing_period": "weekly", "deposit_amount": 0, "tax_percent": 12, "utility_charges": 0, "mandatory_charges": 0, "charge_notes": "Extended business stay weekly package."}
+    ],
+    "image_url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=80"
+  },
+  {
+    "title": "Palm Grove Eco Wellness Resort Calangute",
+    "description": "Lush coastal resort retreat with private plunge pools, ayurvedic spa, organic dining, and high-speed fiber Wi-Fi for workations.",
+    "property_type": "resort",
+    "address": "Baga-Calangute Coastal Belt, North Goa",
+    "city": "Goa",
+    "locality": "Calangute",
+    "latitude": 15.5465,
+    "longitude": 73.7589,
+    "capacity": 4,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "house_rules": ["Pool timings 7 AM - 9 PM", "Outside visitors must register at reception"],
+    "lifestyle_tags": ["luxury", "quiet", "family", "remote work"],
+    "amenities": ["Wi-Fi", "AC", "Pool", "Breakfast", "Parking", "Gym", "Security"],
+    "prices": [
+      {"amount": 7500, "currency": "INR", "billing_period": "nightly", "deposit_amount": 3000, "tax_percent": 18, "utility_charges": 0, "mandatory_charges": 500, "charge_notes": "Resort amenity & wellness cess INR 500/night + 18% GST."}
+    ],
+    "image_url": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1000&q=80"
+  },
+  {
+    "title": "BlueRidge Tech Park Studio PG Hinjewadi",
+    "description": "Clean, furnished single and twin-sharing PG near Rajiv Gandhi Infotech Park Phase 1 and Symbiosis Campus. Ideal for interns and IT engineers.",
+    "property_type": "pg",
+    "address": "Phase 1 Road, Hinjewadi",
+    "city": "Pune",
+    "locality": "Hinjewadi",
+    "latitude": 18.5924,
+    "longitude": 73.7398,
+    "capacity": 2,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "house_rules": ["Gate closes 11:30 PM on weekdays", "Vegetarian mess available"],
+    "lifestyle_tags": ["student", "budget", "vegetarian", "near college"],
+    "amenities": ["Wi-Fi", "Meals", "Laundry", "Power Backup", "Security", "CCTV"],
+    "prices": [
+      {"amount": 11500, "currency": "INR", "billing_period": "monthly", "deposit_amount": 12000, "tax_percent": 0, "utility_charges": 400, "mandatory_charges": 0, "charge_notes": "Two meals daily included; fixed INR 400 common utility fee."}
+    ],
+    "image_url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1000&q=80"
+  },
+  {
+    "title": "Balewadi Parkside 3BHK Family Villa",
+    "description": "Spacious 3BHK semi-furnished residence in a gated Baner-Balewadi enclave with two covered parking bays, terrace garden, and rapid access to Mumbai-Pune Expressway.",
+    "property_type": "house",
+    "address": "High Street Lane, Baner",
+    "city": "Pune",
+    "locality": "Baner",
+    "latitude": 18.5642,
+    "longitude": 73.7769,
+    "capacity": 6,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "house_rules": ["11-month standard residential lease", "Pets permitted"],
+    "lifestyle_tags": ["family", "quiet", "pet friendly"],
+    "amenities": ["Wi-Fi", "Parking", "Kitchen", "Power Backup", "Security", "Gym"],
+    "prices": [
+      {"amount": 38000, "currency": "INR", "billing_period": "monthly", "deposit_amount": 100000, "tax_percent": 0, "utility_charges": 2500, "mandatory_charges": 1500, "charge_notes": "Society maintenance INR 1,500/mo."}
+    ],
+    "image_url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1000&q=80"
+  },
+  {
+    "title": "Powai Lakefront Residency 1BHK",
+    "description": "Bright 1BHK apartment overlooking Powai Lake, walking distance to Hiranandani Hospital and IIT Bombay main gate. Ideal for postgrads and consultants.",
+    "property_type": "house",
+    "address": "Central Avenue, Hiranandani Gardens, Powai",
+    "city": "Mumbai",
+    "locality": "Powai",
+    "latitude": 19.1197,
+    "longitude": 72.9051,
+    "capacity": 2,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "house_rules": ["Society NOC required for bachelors", "No loud parties"],
+    "lifestyle_tags": ["quiet", "near college", "near hospital", "remote work"],
+    "amenities": ["Wi-Fi", "AC", "Kitchen", "Security", "CCTV", "Gym"],
+    "prices": [
+      {"amount": 42000, "currency": "INR", "billing_period": "monthly", "deposit_amount": 125000, "tax_percent": 0, "utility_charges": 2000, "mandatory_charges": 0, "charge_notes": "Gas & electricity billed by society meter."}
+    ],
+    "image_url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80"
+  },
+  {
+    "title": "Bandra West Boutique Transit Hotel",
+    "description": "Chic urban hotel in Pali Hill, Bandra West, offering quick BKC commute, artisanal cafe breakfast, and flexible weekly packages.",
+    "property_type": "hotel",
+    "address": "16th Road, Pali Hill, Bandra West",
+    "city": "Mumbai",
+    "locality": "Bandra",
+    "latitude": 19.0625,
+    "longitude": 72.8312,
+    "capacity": 2,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "house_rules": ["Non-smoking rooms", "Late check-out subject to availability"],
+    "lifestyle_tags": ["luxury", "non-smoking", "remote work"],
+    "amenities": ["Wi-Fi", "AC", "Breakfast", "Workspace", "CCTV"],
+    "prices": [
+      {"amount": 5400, "currency": "INR", "billing_period": "nightly", "deposit_amount": 0, "tax_percent": 12, "utility_charges": 0, "mandatory_charges": 0, "charge_notes": "Includes complimentary breakfast."}
+    ],
+    "image_url": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1000&q=80"
+  },
+  {
+    "title": "CyberHub Scholars Hostel Gachibowli",
+    "description": "Affordable student & trainee hostel right beside IIIT Hyderabad and AIG Hospitals. Dedicated study hall, high-speed mesh Wi-Fi, and hygienic mess.",
+    "property_type": "hostel",
+    "address": "Old Mumbai Highway, Gachibowli",
+    "city": "Hyderabad",
+    "locality": "Gachibowli",
+    "latitude": 17.4428,
+    "longitude": 78.3545,
+    "capacity": 2,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "house_rules": ["Study hall silent 24/7", "ID verification mandatory"],
+    "lifestyle_tags": ["student", "budget", "near college", "near hospital", "non-smoking"],
+    "amenities": ["Wi-Fi", "Meals", "Laundry", "Workspace", "Security", "Power Backup"],
+    "prices": [
+      {"amount": 7800, "currency": "INR", "billing_period": "monthly", "deposit_amount": 6000, "tax_percent": 0, "utility_charges": 0, "mandatory_charges": 300, "charge_notes": "Twin-sharing room with 3 meals included."}
+    ],
+    "image_url": "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=1000&q=80"
+  },
+  {
+    "title": "HITEC City Prime Executive PG Madhapur",
+    "description": "Premium private-room PG walking distance from Raidurg Metro and Cyber Towers, featuring daily housekeeping, gym corner, and app-based support.",
+    "property_type": "pg",
+    "address": "Ayyappa Society, Madhapur",
+    "city": "Hyderabad",
+    "locality": "Madhapur",
+    "latitude": 17.4485,
+    "longitude": 78.3872,
+    "capacity": 1,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "house_rules": ["30-day notice period", "No smoking inside rooms"],
+    "lifestyle_tags": ["remote work", "near metro", "non-smoking"],
+    "amenities": ["Wi-Fi", "AC", "Meals", "Laundry", "Gym", "Power Backup", "CCTV"],
+    "prices": [
+      {"amount": 16500, "currency": "INR", "billing_period": "monthly", "deposit_amount": 16500, "tax_percent": 0, "utility_charges": 800, "mandatory_charges": 0, "charge_notes": "Private AC room with weekday breakfast & dinner."}
+    ],
+    "image_url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1000&q=80"
+  },
+  {
+    "title": "Hauz Khas Heritage Studio House",
+    "description": "Sunlit designer studio apartment near Hauz Khas Metro and IIT Delhi, surrounded by parks, cafes, and quick AIIMS connectivity.",
+    "property_type": "house",
+    "address": "Block C, Hauz Khas Enclave",
+    "city": "Delhi",
+    "locality": "Hauz Khas",
+    "latitude": 28.5494,
+    "longitude": 77.2001,
+    "capacity": 2,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "house_rules": ["Quiet residential block", "Minimum 3-month stay preferred"],
+    "lifestyle_tags": ["quiet", "near metro", "near college", "near hospital", "remote work"],
+    "amenities": ["Wi-Fi", "AC", "Kitchen", "Workspace", "CCTV"],
+    "prices": [
+      {"amount": 26000, "currency": "INR", "billing_period": "monthly", "deposit_amount": 52000, "tax_percent": 0, "utility_charges": 1200, "mandatory_charges": 0, "charge_notes": "Water included; BSES electricity actuals."}
+    ],
+    "image_url": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1000&q=80"
+  }
+]
